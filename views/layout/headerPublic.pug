@@ -1,0 +1,27 @@
+header.bg-indigo-600.p-4
+    div.container.mx-auto.px-4.container.mx-auto.flex.justify-between.items-center
+        a(href="/")
+            h1(class="text-white text-2xl font-bold text-center") Bienes
+                span.font-normal Raices
+
+        nav(class="my-5 text-sm md:flex md:items-center md:gap-3 font-bold text-white hidden")
+            a(href="/nosotros" class="") Nosotros
+            a(href="/propiedades" class="") Propiedades
+            a(href="/auth/registro" class="") Crear Cuenta
+            a(href="/auth/login" class="bg-indigo-800 py-2 px-10 rounded-md") Iniciar Sesión
+
+div(class="bg-indigo-700 py-5 hidden lg:block")
+    div(class="container mx-auto flex justify-between items-center")
+        nav(class="flex gap-4")
+            a(href="/categoria/1" class="text-sm font-bold uppercase text-white") Casas
+            a(href="/categoria/2" class="text-sm font-bold uppercase text-white") Departamentos
+            a(href="/categoria/3" class="text-sm font-bold uppercase text-white") Bodegas
+            a(href="/categoria/4" class="text-sm font-bold uppercase text-white") Terrenos
+            a(href="/categoria/5" class="text-sm font-bold uppercase text-white") Cabañas
+
+        form(action="/buscador", method="POST" class="flex gap-3 items-center")
+            input(type="hidden" name="_csrf" value=csrfToken)
+            
+            label(for="termino" class="text-sm uppercase font-bold text-white") Búsqueda:
+            input(type="text" name="termino" id="termino" placeholder="Buscar Propiedad" class="rounded-sm p-2 shadow")
+            input(type="submit" value="Buscar" class="bg-indigo-800 text-white text-sm rounded-md px-4 py-2 font-bold hover:bg-indigo-400 cursor-pointer")

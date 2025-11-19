@@ -1,0 +1,11 @@
+div(class="bg-white shadow rounded-md")
+    //- img(src=`/uploads/${casa.imagen}` alt=`Imagen de la propiedad ${casa.titulo}` class="w-full h-48 object-cover")
+    div(class="p-5 space-y-2")
+        h3(class="text-2xl font-bold")= propiedad.titulo
+        p(class="text-sm text-gray-600") Habitaciones: 
+            span(class="font-bold")= propiedad.habitaciones
+        p(class="text-sm text-gray-600") Baños:  
+            span(class="font-bold")= propiedad.wc
+        p(class="text-sm text-gray-600") Precio:  
+            span(class="font-bold")= propiedad.precio.nombre
+        a(href=`/propiedades/${propiedad.id}` class="bg-indigo-600 w-full text-center block font-bold text-white p-2 rounded-md") Ver Propiedad
