@@ -1,3 +1,6 @@
+import dns from 'node:dns';
+dns.setDefaultResultOrder('ipv4first');
+
 //const express = require('express');
 import express from 'express';
 import csrf from 'csurf';
